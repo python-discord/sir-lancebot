@@ -76,10 +76,12 @@ async def main() -> None:
         )
 
         async with bot.instance as _bot:
-            _bot.add_check(whitelist_check(
-                channels=constants.WHITELISTED_CHANNELS,
-                roles=constants.STAFF_ROLES,
-            ))
+            _bot.add_check(
+                whitelist_check(
+                    channels=constants.WHITELISTED_CHANNELS,
+                    roles=constants.STAFF_ROLES,
+                )
+            )
             if constants.Client.in_ci:
                 await test_bot_in_ci(_bot)
             else:
