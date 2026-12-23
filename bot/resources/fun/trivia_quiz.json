@@ -62,6 +62,33 @@
       ],
       "question": "Who was Nintendo's biggest competitor in 1990?",
       "answer": "Sega"
+    },
+    {
+      "id": 8,
+      "hints": [
+        "It was released after 1980.",
+        "It was released before 1990."
+      ],
+      "question": "What year was the NES released in Japan?",
+      "answer": "1983"
+    },
+    {
+      "id": 9,
+      "hints": [
+        "It was released after 1980.",
+        "It was released before 1990."
+      ],
+      "question": "What Zelda game was released on the SNES?",
+      "answer": ["A Link to the Past", "Link to the Past"]
+    },
+    {
+      "id": 10,
+      "hints": [
+        "It was released after 1980.",
+        "It was released before 1990."
+      ],
+      "question": "What is the best selling game on the SNES?",
+      "answer": "Super Mario World"
     }
   ],
   "general": [
@@ -285,8 +312,51 @@
       "id": 136,
       "question": "At what year did Christopher Columbus discover America?",
       "answer": "1492",
-      "info": "The explorer Christopher Columbus made four trips across the Atlantic Ocean from Spain: in 1492, 1493, 1498 and 1502. He was determined to find a direct water route west from Europe to Asia, but he never did. Instead, he stumbled upon the Americas"
+      "info": "The explorer Christopher Columbus made four trips across the Atlantic Ocean from Spain: in 1492, 1493, 1498 and 1502. He was determined to find a direct water route west from Europe to Asia, but he never did. Instead, he stumbled upon the Americas."
+    },
+    {
+      "id": 137,
+      "question": "What is the name of the longest river in the world?",
+      "answer": "Nile",
+      "info": "The Nile River is the longest river in the world. It is 6,650 Kilometres (4,132 miles)."
+      },
+    {
+      "id": 138,
+      "question": "What year was the first iPhone released?",
+      "answer": "2007",
+      "info": "The first iPhone was announced on by Steve Jobs on January 9, 2007 and was later released on June 29, 2007."
+    },
+    {
+      "id": 139,
+      "question": "What is the largest desert in the world?",
+      "answer": "Antarctica",
+      "info": "Antarctica is the largest desert in the world as deserts are not defined by high temperature and are instead defined through low precipitation."
+    },
+    {
+      "id": 140,
+      "question": "Which country has the most time zones?",
+      "answer": "France",
+      "info": "France has 12 timezones (13 if you include its claim of Antarctica) due to overseas territories"
+    },
+    {
+      "id": 141,
+      "question": "What country has the highest population?",
+      "answer": "India",
+      "info": "India has the highest population of any country in the world, with a population of 1.48 Billion. It overtook China in 2023."
+    },
+    {
+      "id": 142,
+      "question": "What is the largest country in the world?",
+      "answer": "Russia",
+      "info": "Russia is the largest country in the world with an area of roughly 17 Million square kilometres."
+    },
+    {
+      "id": 143,
+      "question": "When did the First World War end?",
+      "answer": "1918",
+      "info": "The first world war ended at 11:00 AM on the 11th of November 1918 with the signing of the Armistice of Compiègne."
     }
+
   ],
   "math": [
     {
